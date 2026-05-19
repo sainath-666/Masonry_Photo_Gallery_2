@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lumen Studio - A premium masonry photography portfolio and gallery showcasing monochromatic streetscapes and organic fine art photography.">
+    <title>LUMEN // Premium Photography Gallery</title>
+
+    <!-- Preconnect Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Modern premium typography: Syne for bold headings, Outfit for clean geometric body text -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Premium Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+
+    <!-- Ambient Glowing Decorative Blobs -->
+    <div class="ambient-blob ambient-blob--1" aria-hidden="true"></div>
+    <div class="ambient-blob ambient-blob--2" aria-hidden="true"></div>
+    <div class="ambient-blob ambient-blob--3" aria-hidden="true"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-bar" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Modern Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loader-content">
+            <div class="loader-shutter">
+                <div class="shutter-blade"></div>
+                <div class="shutter-blade"></div>
+                <div class="shutter-blade"></div>
+                <div class="shutter-blade"></div>
+                <div class="shutter-blade"></div>
+                <div class="shutter-blade"></div>
+            </div>
+            <div class="loader-logo">LUMEN // STUDIO</div>
+            <div class="loader-progress-text" id="loader-progress-text">0%</div>
+            <div class="loader-bar-container">
+                <div class="loader-bar" id="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <header class="navbar-wrapper" id="main-header">
+        <nav class="navbar container" aria-label="Main Navigation">
+            <a href="#home" class="logo" id="nav-logo" aria-label="Lumen Studio Home">
+                <span class="logo-text">LUMEN</span><span class="logo-accent">//</span><span class="logo-subtext">STUDIO</span>
+            </a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active" id="link-home">Home</a></li>
+                <li><a href="#gallery-one" class="nav-link" id="link-gallery-one">Urban Monoliths</a></li>
+                <li><a href="#gallery-two" class="nav-link" id="link-gallery-two">Organic Forms</a></li>
+                <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+                <li><a href="#contact" class="btn btn-nav" id="btn-nav-action">Inquire</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Full-Screen Hero Section -->
+    <section class="hero-section" id="home">
+        <!-- Ken Burns Slider Background -->
+        <div class="hero-bg-slider" aria-hidden="true">
+            <div class="hero-slide active" style="background-image: linear-gradient(to bottom, rgba(13, 14, 18, 0.4), rgba(13, 14, 18, 0.9)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1920&auto=format&fit=crop');"></div>
+            <div class="hero-slide" style="background-image: linear-gradient(to bottom, rgba(13, 14, 18, 0.4), rgba(13, 14, 18, 0.9)), url('https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1920&auto=format&fit=crop');"></div>
+            <div class="hero-slide" style="background-image: linear-gradient(to bottom, rgba(13, 14, 18, 0.4), rgba(13, 14, 18, 0.9)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1920&auto=format&fit=crop');"></div>
+        </div>
+
+        <div class="hero-content container reveal">
+            <span class="hero-tagline">PHOTOGRAPHY & FINE ART STUDIO</span>
+            <h1 class="hero-title">CAPTURING THE<br><span class="text-glow">ESSENCE OF LIGHT</span></h1>
+            <p class="hero-subtitle">Exploring the intricate boundaries of geometry, organic texture, and cinematic shadows. A visual study of spatial narratives.</p>
+            <div class="hero-actions">
+                <a href="#gallery-one" class="btn btn-primary" id="hero-btn-explore">
+                    <span>Explore Galleries</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary" id="hero-btn-contact">Get in Touch</a>
+            </div>
+        </div>
+
+        <!-- Floating Scroll Down Indicator -->
+        <a href="#gallery-one" class="scroll-down-indicator" id="scroll-down-btn" aria-label="Scroll down to galleries">
+            <span class="mouse-icon">
+                <span class="mouse-wheel"></span>
+            </span>
+            <span class="scroll-text">SCROLL TO EXPLORE</span>
+        </a>
+    </section>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- Gallery One Section -->
+        <section class="gallery-section section-padding" id="gallery-one">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-number">01</span>
+                    <h2 class="section-title">URBAN MONOLITHS</h2>
+                    <p class="section-subtitle">A high-contrast exploration of geometry, structural symmetry, and concrete shadows in modern architectural design.</p>
+                </header>
+
+                <!-- Masonry Grid for Gallery One -->
+                <div class="gallery-grid" id="gallery-one-grid" role="region" aria-label="Urban Monoliths Gallery">
+                    <!-- Cards will be dynamically injected by script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Mid-Page Parallax Banner -->
+        <section class="parallax-banner" aria-label="Featured Showcase">
+            <div class="parallax-bg" style="background-image: linear-gradient(to right, rgba(13, 14, 18, 0.85), rgba(13, 14, 18, 0.4)), url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1920&auto=format&fit=crop');"></div>
+            <div class="container parallax-content reveal">
+                <span class="parallax-tag">INSPIRATION</span>
+                <blockquote class="parallax-quote">
+                    "Photography is the simultaneous recognition, in a fraction of a second, of the significance of an event as well as of a precise organization of forms."
+                </blockquote>
+                <cite class="parallax-author">— Henri Cartier-Bresson</cite>
+            </div>
+        </section>
+
+        <!-- Gallery Two Section -->
+        <section class="gallery-section section-padding" id="gallery-two">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-number">02</span>
+                    <h2 class="section-title">ORGANIC FORMS</h2>
+                    <p class="section-subtitle">Capturing the delicate textures, raw gradients, and quiet landscapes found in the natural environment.</p>
+                </header>
+
+                <!-- Masonry Grid for Gallery Two -->
+                <div class="gallery-grid" id="gallery-two-grid" role="region" aria-label="Organic Forms Gallery">
+                    <!-- Cards will be dynamically injected by script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Premium Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="contact-layout">
+                    <!-- Contact Info Panel -->
+                    <div class="contact-info reveal">
+                        <header class="section-header">
+                            <span class="section-number">03</span>
+                            <h2 class="section-title">WORK WITH US</h2>
+                            <p class="section-subtitle">Let's craft visual narratives that resonate. Get in touch to schedule a session, buy fine art prints, or collaborate on a project.</p>
+                        </header>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="icon-circle">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div>
+                                    <h3>Email Us</h3>
+                                    <p><a href="mailto:hello@lumenstudio.com">hello@lumenstudio.com</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="icon-circle">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div>
+                                    <h3>Call Us</h3>
+                                    <p><a href="tel:+13235550190">+1 (323) 555-0190</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="icon-circle">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div>
+                                    <h3>Our Studio</h3>
+                                    <p>8420 Melrose Ave, West Hollywood, CA 90069</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Panel -->
+                    <div class="contact-form-card reveal">
+                        <form id="contact-form" class="premium-form" action="#" method="POST" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="form-name" class="form-input" placeholder=" " required autocomplete="name">
+                                    <label for="form-name" class="form-label">Full Name</label>
+                                    <span class="form-border"></span>
+                                    <span class="error-msg" id="name-error">Please enter your name</span>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="form-email" class="form-input" placeholder=" " required autocomplete="email">
+                                    <label for="form-email" class="form-label">Email Address</label>
+                                    <span class="form-border"></span>
+                                    <span class="error-msg" id="email-error">Please enter a valid email</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="form-subject" class="form-input" placeholder=" ">
+                                <label for="form-subject" class="form-label">Subject</label>
+                                <span class="form-border"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea id="form-message" class="form-input form-textarea" placeholder=" " required></textarea>
+                                <label for="form-message" class="form-label">Message Details</label>
+                                <span class="form-border"></span>
+                                <span class="error-msg" id="message-error">Please enter your message</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="form-submit-btn">
+                                <span>Send Message</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </button>
+
+                            <!-- Success Banner -->
+                            <div class="form-success-message" id="form-success">
+                                <div class="success-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <div>
+                                    <h4>Message Sent!</h4>
+                                    <p>Thank you. We will get back to you within 24 hours.</p>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modern Fullscreen Lightbox Modal -->
+    <div class="lightbox" id="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image Lightbox Viewer">
+        <!-- Close Button -->
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+
+        <!-- Navigation Buttons -->
+        <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous Image">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <button class="lightbox-next" id="lightbox-next" aria-label="Next Image">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+
+        <!-- Lightbox Content Container -->
+        <div class="lightbox-content-wrapper">
+            <div class="lightbox-image-container">
+                <!-- Loader inside Lightbox -->
+                <div class="lightbox-spinner" id="lightbox-spinner" aria-hidden="true"></div>
+                <!-- Main Image -->
+                <img src="" alt="" class="lightbox-img" id="lightbox-img">
+            </div>
+
+            <!-- Lightbox Caption & Info -->
+            <div class="lightbox-details" id="lightbox-details">
+                <div class="lightbox-meta">
+                    <span class="lightbox-category" id="lightbox-category">ARCHITECTURE</span>
+                    <span class="lightbox-index" id="lightbox-index">01 / 20</span>
+                </div>
+                <h3 class="lightbox-title" id="lightbox-title">Monolith No. 5</h3>
+                <div class="lightbox-specs-row">
+                    <span class="lightbox-spec" id="lightbox-specs">Sony A7R V • 24mm • f/2.8 • ISO 100</span>
+                    <span class="lightbox-photographer" id="lightbox-photographer">Elena Rostova</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modern Premium Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#home" class="logo" aria-label="Lumen Studio Home">
+                    <span class="logo-text">LUMEN</span><span class="logo-accent">//</span><span class="logo-subtext">STUDIO</span>
+                </a>
+                <p class="footer-desc">A collaborative photography studio making art accessible. Capturing beauty in structure and nature.</p>
+            </div>
+            
+            <div class="footer-links-group">
+                <h3>Sitemap</h3>
+                <ul>
+                    <li><a href="#home" class="footer-link">Home</a></li>
+                    <li><a href="#gallery-one" class="footer-link">Urban Monoliths</a></li>
+                    <li><a href="#gallery-two" class="footer-link">Organic Forms</a></li>
+                    <li><a href="#contact" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-socials">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Behance">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"></path><path d="M12 2v20"></path><path d="M4.93 4.93a10 10 0 0 1 14.14 0"></path></svg>
+                    </a>
+                    <a href="https://500px.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="500px">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle></svg>
+                    </a>
+                    <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Dribbble">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.49-11.05 1-11.6 8.56"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container">
+            <p class="copyright">&copy; 2026 LUMEN STUDIO. ALL RIGHTS RESERVED. DESIGNED FOR PREMIUM PRESENTATION.</p>
+            <a href="#home" class="back-to-top" id="back-to-top-btn" aria-label="Scroll back to top">
+                <span>BACK TO TOP</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
